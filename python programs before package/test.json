@@ -1,0 +1,17 @@
+[
+    {
+        "id": 101,
+        "name": "kunal shahi",
+        "address": "gurgaon",
+        "qualification": [
+            {
+                "name": "10th",
+                "passingyear": "2022"
+            },
+            {
+                "name": "12th",
+                "passingyear": "2024"
+            }
+        ]
+    }
+]
